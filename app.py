@@ -41,8 +41,9 @@ def main():
     print(f'Currency: {currency.name}')
     print(f'{currency.codein} - {currency.code}')
 
-    print(f'Compra: R$ {currency.bid:.2f}')
-    print(f'Máxima: R$ {currency.high:.2f}')
+
+    print(f'Buy: R$ {currency.bid:.2f}')
+    print(f'Max: R$ {currency.high:.2f}')
 
 if __name__ == '__main__':
     main()
